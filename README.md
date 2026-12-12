@@ -145,13 +145,10 @@ GameManagerでスコアとライフを管理し、
 
 ### Main Menu
 <img width="1022" height="457" alt="candy main menu" src="https://github.com/user-attachments/assets/fee6ceae-7ec4-4725-a574-c832e96f7844" />
-
 ### Gameplay
 <img width="910" height="457" alt="candy 1" src="https://github.com/user-attachments/assets/fec1fb4e-ae74-4b46-8ddf-23069d03d938" />
 ### Game Over
-
 <img width="907" height="457" alt="candy game over" src="https://github.com/user-attachments/assets/e34bfcda-9947-4ce5-bbde-e7478ac151a7" />
-
 ## ポートフォリオ | Portfolio
 
 https://praveennegi1308.carrd.co/
